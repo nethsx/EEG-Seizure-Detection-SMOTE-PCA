@@ -1,0 +1,19 @@
+# Local development
+.vscode/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Dataset and generated training and evaluation arrays
+/epileptic_seizure_recognition.csv
+*.npy
+
+# Scripts generate these in the root. Published figures live in results/.
+/class_distribution.png
+/*_cm.png
+/chart_*.png
+
+# Local course reports and drafts
+/EEG_Seizure_Detection*.docx
+/EEG_Seizure_Detection*.pdf
